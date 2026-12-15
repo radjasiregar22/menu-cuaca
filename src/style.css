@@ -1,33 +1,33 @@
-:root { --gelap: #2b1a14; --krem: #fff4e6; --oranye: #e8833a; --ungu: #5b3a6b; --emas: #f2b45a; }
+:root { --gelap: #4a1d33; --krem: #fff0f6; --oranye: #e6508a; --ungu: #b02a63; --emas: #ffc2da; }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--gelap);
   background: var(--krem); line-height: 1.5; }
 header { padding: 2.5rem 1rem 3rem; text-align: center; color: #fff;
-  background: linear-gradient(180deg, var(--ungu) 0%, #b4546a 55%, var(--oranye) 100%); }
+  background: linear-gradient(180deg, #d63a7a 0%, #ea5f97 55%, #f58fb8 100%); }
 header h1 { margin: 0; font-size: 2rem; }
 header p { margin: .25rem 0 0; opacity: .9; }
 main { max-width: 960px; margin: -1.75rem auto 3rem; padding: 0 1rem; }
-.panel { background: #fff; border-radius: 16px; padding: 1.25rem; box-shadow: 0 4px 18px rgba(43,26,20,.12); margin-bottom: 1.5rem; }
+.panel { background: #fff; border-radius: 16px; padding: 1.25rem; box-shadow: 0 4px 18px rgba(176,42,99,.15); margin-bottom: 1.5rem; }
 .cuaca { display: flex; align-items: center; gap: 1rem; }
 #ikon-cuaca { font-size: 3rem; }
 #cuaca-ringkas { font-size: 1.4rem; font-weight: 700; margin: 0; }
-#cuaca-lokasi, #alasan { margin: 0; color: #6b5249; }
+#cuaca-lokasi, #alasan { margin: 0; color: #8a4a65; }
 .aksi { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; align-items: center; }
 button { font: inherit; cursor: pointer; border-radius: 999px; border: 1px solid var(--oranye);
   background: #fff; color: var(--gelap); padding: .4rem .9rem; }
 button:hover, button:focus-visible { background: var(--emas); outline: none; }
 button.utama { background: var(--oranye); color: #fff; }
-#status { min-height: 1.4em; margin: .5rem 0 0; font-size: .9rem; color: #8a4b2a; }
+#status { min-height: 1.4em; margin: .5rem 0 0; font-size: .9rem; color: #b02a63; }
 h2 { margin: 0 0 .75rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
-.kartu { position: relative; border: 1px solid #f0d9bd; border-radius: 14px; padding: 1rem; background: #fffaf2; }
+.kartu { position: relative; border: 1px solid #f7c6da; border-radius: 14px; padding: 1rem; background: #fff7fa; }
 .kartu .nomor { position: absolute; top: .6rem; right: .8rem; font-weight: 700; color: var(--oranye); }
 .kartu .emoji { font-size: 2.2rem; }
 .kartu h3 { margin: .25rem 0 0; }
 .kategori { margin: 0; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ungu); }
-.deskripsi { color: #5a443c; }
+.deskripsi { color: #6e3a52; }
 .harga { font-weight: 700; margin: .5rem 0 0; }
 .grup h3 { margin: 1rem 0 .25rem; color: var(--ungu); }
-.baris { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px dashed #e8d3b8; }
-.baris small { display: block; color: #7a625a; }
-footer { text-align: center; font-size: .85rem; color: #7a625a; padding: 0 1rem 2rem; }
+.baris { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px dashed #f3c9db; }
+.baris small { display: block; color: #8a4a65; }
+footer { text-align: center; font-size: .85rem; color: #8a4a65; padding: 0 1rem 2rem; }
