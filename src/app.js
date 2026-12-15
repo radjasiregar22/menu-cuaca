@@ -30,7 +30,9 @@
 
     const daftar = $('rekomendasi');
     daftar.replaceChildren();
-    S.rekomendasi(profil, 3).forEach((r, i) => {
+    const top = S.rekomendasi(profil, 3);
+    $('dino-bicara').textContent = 'Cuaca begini, cobain ' + top[0].item.nama + ' ya! ' + IKON[profil.kondisi];
+    top.forEach((r, i) => {
       const kartu = el('article', 'kartu');
       kartu.append(el('span', 'nomor', '#' + (i + 1)), el('div', 'emoji', r.item.emoji),
         el('h3', '', r.item.nama), el('p', 'kategori', r.item.kategori),

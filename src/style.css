@@ -2,7 +2,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--gelap);
   background: var(--krem); line-height: 1.5; }
-header { padding: 2.5rem 1rem 3rem; text-align: center; color: #fff;
+header { padding: 2.5rem 1rem 4.5rem; text-align: center; color: #fff;
   background: linear-gradient(180deg, #d63a7a 0%, #ea5f97 55%, #f58fb8 100%); }
 header h1 { margin: 0; font-size: 2rem; }
 header p { margin: .25rem 0 0; opacity: .9; }
@@ -31,3 +31,12 @@ h2 { margin: 0 0 .75rem; }
 .baris { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px dashed #f3c9db; }
 .baris small { display: block; color: #8a4a65; }
 footer { text-align: center; font-size: .85rem; color: #8a4a65; padding: 0 1rem 2rem; }
+
+.dino-wrap { display: flex; flex-direction: column; align-items: center; margin-top: 1rem; }
+.gelembung { position: relative; margin: 0 0 .6rem; padding: .45rem .9rem; border-radius: 14px;
+  background: #fff; color: var(--gelap); font-weight: 600; box-shadow: 0 2px 8px rgba(74,29,51,.2); }
+.gelembung::after { content: ''; position: absolute; left: 50%; bottom: -8px; margin-left: -8px;
+  border: 8px solid transparent; border-bottom: 0; border-top-color: #fff; }
+.dino { width: 150px; height: auto; animation: goyang 2.4s ease-in-out infinite; transform-origin: 50% 100%; }
+@keyframes goyang { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-6px) rotate(1.5deg); } }
+@media (prefers-reduced-motion: reduce) { .dino { animation: none; } }
