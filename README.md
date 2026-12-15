@@ -15,4 +15,19 @@ Buka `index.html` di peramban, atau jalankan `python3 -m http.server` lalu buka 
 - `src/app.js`, `src/style.css`, `index.html` – tampilan
 - `test/rekomendasi.test.js` – tes logika: `node test/rekomendasi.test.js`
 
-Belum ada deploy. Ganti data di `src/menu.js` dengan menu asli kapan saja.
+## Deploy ke Cloudflare Pages
+Situs ini statis dan tidak butuh build. Pengaturan di dashboard Cloudflare (Workers & Pages → Create → Pages → Connect to Git):
+
+| Pengaturan | Nilai |
+|---|---|
+| Production branch | `main` |
+| Framework preset | None |
+| Build command | *(kosongkan)* |
+| Build output directory | `/` |
+
+- `_headers` di root ikut dibaca Cloudflare Pages: menambah header keamanan dasar, mengizinkan geolokasi hanya dari situs sendiri, dan membatasi cache `src/*` selama 5 menit.
+- Karena output direktori adalah root repo, file seperti `README.md` dan `test/` ikut terpublikasi. Tidak ada rahasia di dalamnya, tapi bisa dipindah ke folder `public/` nanti kalau mau lebih rapi.
+- Setelah tersambung, setiap push ke `main` akan ter-deploy otomatis, dan push ke branch lain menghasilkan URL preview.
+- API cuaca Open-Meteo dipanggil langsung dari browser pengunjung, jadi tidak perlu variabel lingkungan atau secret.
+
+Ganti data di `src/menu.js` dengan menu asli kapan saja.

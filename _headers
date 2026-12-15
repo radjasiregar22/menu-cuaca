@@ -1,0 +1,9 @@
+# Header untuk Cloudflare Pages (file ini dibaca otomatis jika berada di root output).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(self), camera=(), microphone=()
+
+# Aset tidak punya hash di nama file, jadi cache dibuat singkat agar perubahan cepat terlihat.
+/src/*
+  Cache-Control: public, max-age=300
