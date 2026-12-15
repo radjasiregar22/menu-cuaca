@@ -1,4 +1,4 @@
-:root { --gelap: #4a1d33; --krem: #fff0f6; --oranye: #e6508a; --ungu: #b02a63; --emas: #ffc2da; }
+:root { --gelap: #4a1d33; --krem: #fff0f6; --oranye: #e6508a; --ungu: #b02a63; --emas: #ffc2da; --tombol: #b0124f; }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--gelap);
   background: var(--krem); line-height: 1.5; }
@@ -13,10 +13,10 @@ main { max-width: 960px; margin: -1.75rem auto 3rem; padding: 0 1rem; }
 #cuaca-ringkas { font-size: 1.4rem; font-weight: 700; margin: 0; }
 #cuaca-lokasi, #alasan { margin: 0; color: #8a4a65; }
 .aksi { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; align-items: center; }
-button { font: inherit; cursor: pointer; border-radius: 999px; border: 1px solid var(--oranye);
+button { font: inherit; cursor: pointer; border-radius: 999px; border: 1px solid var(--tombol);
   background: #fff; color: var(--gelap); padding: .4rem .9rem; }
 button:hover, button:focus-visible { background: var(--emas); outline: none; }
-button.utama { background: var(--oranye); color: #fff; }
+button.utama { background: var(--tombol); color: #fff; }
 #status { min-height: 1.4em; margin: .5rem 0 0; font-size: .9rem; color: #b02a63; }
 h2 { margin: 0 0 .75rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
